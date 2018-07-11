@@ -24,5 +24,10 @@ Run the following command to check for any build failure.
 ./gradlew assembleDebug assembleRelease
 ```
 
+## License
+
+This project is licensed under the MIT License - see the [LICENSE.md](https://github.com/project-travel-mate/Travel-Mate/blob/master/LICENSE) file for details
+
+
 [android-studio]: http://developer.android.com/sdk/
 
