@@ -7,7 +7,7 @@ These instructions will get you a copy of the project up and running on your loc
 - [Android Studio][android-studio], with a recent version of the Android SDK.
 
 ### Installation
-Clone this repository and import into **Android Studio**
+- Clone this repository and import into **Android Studio**
 ```bash
 git clone git@github.com:project-travel-mate/Travel-Mate.git
 ```
