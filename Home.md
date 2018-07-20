@@ -24,6 +24,10 @@ Run the following command to check for any build failure.
 ./gradlew assembleDebug assembleRelease
 ```
 
+### Checkstyle violations error
+We have added checkstyle file to maintain a coding standard throughout the application.
+If you face any checkstyle errors, check out the html file at `Android/app/build/reports/checkstyle/checkstyle.html`. It will give you a complete report of where the checkstyle is failing.
+
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE.md](https://github.com/project-travel-mate/Travel-Mate/blob/master/LICENSE) file for details
