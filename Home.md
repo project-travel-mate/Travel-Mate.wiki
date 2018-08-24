@@ -1,10 +1,11 @@
 # Getting Started
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
+These instructions will get you a copy of the project up and be running on your local machine for development and testing purposes.
 
 ### Prerequisites
 - [Android Studio][android-studio], with a recent version of the Android SDK.
 
 ### Installation
+- Download the application from play store from [here](https://play.google.com/store/apps/details?id=io.github.project_travel_mate)
 - Clone this repository and import into **Android Studio**
 ```bash
 git clone git@github.com:project-travel-mate/Travel-Mate.git
